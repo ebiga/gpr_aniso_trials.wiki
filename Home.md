@@ -7,9 +7,9 @@ The problem is a 3-D Euclidean grid, split into three case sizes to select from 
 
 The regression options are:
 * Gaussian Processes: (all with ARD kernels, apparently this problem won't fit otherwise)
- * scikit
- * gpflow (based on tensorflow)
- * GPYTorch Cbased on PyTorch)
+- scikit
+* gpflow (based on tensorflow)
+* GPYTorch Cbased on PyTorch)
 * Neural networks
- * classical fully connected (keras)
- * multi-head self-attention (keras)
+* classical fully connected (keras)
+* multi-head self-attention (keras)
