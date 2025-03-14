@@ -1,4 +1,4 @@
-# Different strategies to implement noiseless regression in Python.
+'''Different strategies to implement noiseless regression in Python.'''
 
 The problem is a 3-D Euclidean grid, split into three case sizes to select from if you cannot run big cases:
 * full: 141×66×5
