@@ -1,0 +1,29 @@
+# Different strategies to implement noiseless regression in Python.
+
+The problem is a 3-D Euclidean grid, split into three case sizes to select from if you cannot run big cases:
+* full: 141×66×5
+* mid: 36×66×5
+* small: 36×33×5
+
+The regression options are:
+* Gaussian Processes:
+** scikit
+** gpflow (based on tensorflow)
+** GPYTorch (based on PyTorch)
+* Neural networks
+** classical fully connected (keras)
+** multi-head self-attention (keras)
+
+All GPRs are performance with ARD kernels, since apparently this problem will not fit otherwise. Not sure yet if it is due to grid characteristics, and/or a combination of that with the actual data.
+
+{| class="wikitable"
+|+ GPR run down
+|-
+! LIBRARY !! Noiseless setup !! Gradient method !! Coding
+|-
+| Scikit || Direct || Scikit minimize numerical, very brittle || Very straightforward
+|-
+| GPFlow || Enforce likelihood variance || Wrap scipy minimise with tensorflow backpropagation || Define kernel and likelihood separately, otherwise straightforward
+|-
+| GPYTorch || Enforce "fixed noise" likelihood variance || PyTorch backpropagation || Define kernel and likelihood separately, requires a class with a forward method, requires the optimiser to be coded
+|}
