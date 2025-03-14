@@ -16,6 +16,7 @@ The regression options are:
 
 All GPRs are performance with ARD kernels, since apparently this problem will not fit otherwise. Not sure yet if it is due to grid characteristics, and/or a combination of that with the actual data.
 
+
 {| class="wikitable"
 |+ GPR run down
 |-
